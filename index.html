@@ -267,6 +267,7 @@
 
     .footer { margin-top:32px; padding:20px 0 8px; border-top:1px solid rgba(13,43,94,.08); color:var(--muted); font-size:12px; text-align:center; line-height:2; }
     .footer strong { color:var(--text); }
+    .footer a { color:var(--bleu); font-weight:700; text-decoration:underline; text-underline-offset:2px; }
 
     @media (max-width:860px) {
       .hero-inner { grid-template-columns:1fr; gap:32px; }
@@ -381,7 +382,7 @@
 
     <div class="footer">
       <strong>FC Sochaux-Montbéliard</strong> · Données <strong>TheSportsDB</strong><br>
-      <span>Mise à jour : <strong>{{LAST_UPDATED}}</strong></span>
+      <span>Mise à jour : <strong>{{LAST_UPDATED}}</strong> · <a href="https://github.com/ohan-fcsm/ical-fcsm/issues/new?template=correction-match.yml">Signaler une erreur</a></span>
     </div>
   </main>
 
